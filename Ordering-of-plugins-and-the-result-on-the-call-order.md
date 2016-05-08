@@ -84,7 +84,7 @@ AppCompatActivity#onResume()
 
 ```
 
-# Advanced Example with return and not calling super
+### Advanced Example with return and not calling super
 
 It's also possible not to call super. This is important for functions like `onOptionsItemSelected`. In this Example we add a options item and listen for clicks. When the Developer options item got clicked the method returns `true` because the event is handled by starting an activity. In this case `super` gets *not* called.
 
