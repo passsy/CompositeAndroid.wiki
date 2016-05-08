@@ -114,6 +114,7 @@ public class DevOptionsPlugin extends ActivityPlugin {
             } catch (ActivityNotFoundException e) {
                 Toast.makeText(getActivity(), "Couldn't open Activity", Toast.LENGTH_SHORT).show();
             }
+            // not calling super!!!
             return true;
         }
 
