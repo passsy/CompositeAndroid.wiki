@@ -23,7 +23,7 @@ class DevOptionsViewTrackingMainActivity extends ViewTrackingMainActivity { ... 
 
 And this is how the plugins get called. For every method call, the `Delegate` calls from the more specialized implementation to the more generic. When the Activity calls `onResume()` the following happens:
 
-```
+```java
 AppCompatActivity#onResume()
 // calls the corresponding delegate to handle the call
 
@@ -124,7 +124,7 @@ public class DevOptionsPlugin extends ActivityPlugin {
 ```
 
 Execution order in detail:
-```
+```java
 Activity#onOptionsItemSelected(item)
 // calls the corresponding delegate to handle the call
 
